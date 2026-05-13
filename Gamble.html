@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Link Directory</title>
+    <style>
+        :root {
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --accent-color: #2d3436;
+            --text-color: #2d3436;
+            --hover-color: #0984e3;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+            margin: 0;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        header img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 { font-size: 1.5rem; margin: 15px 0 5px; }
+        p { color: #636e72; margin-bottom: 30px; }
+
+        .links-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-card {
+            background: var(--card-bg);
+            padding: 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid transparent;
+        }
+
+        .link-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--hover-color);
+            color: var(--hover-color);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+
+        footer { margin-top: 50px; font-size: 0.8rem; color: #b2bec3; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="https://via.placeholder.com/100" alt="Profile Picture">
+        <h1>Your Name/Brand</h1>
+        <p>Expert Explorer & Content Creator</p>
+    </header>
+
+    <div class="links-wrapper">
+        <a href="#" class="link-card">🌐 Main Website</a>
+        <a href="#" class="link-card">📝 Latest Blog Post</a>
+        <a href="#" class="link-card">📸 Instagram Portfolio</a>
+        <a href="#" class="link-card">🐦 Twitter Updates</a>
+        <a href="#" class="link-card">🎥 YouTube Channel</a>
+        <a href="#" class="link-card">💼 LinkedIn Profile</a>
+        <a href="#" class="link-card">💻 GitHub Projects</a>
+        <a href="#" class="link-card">🎙️ Weekly Podcast</a>
+        <a href="#" class="link-card">📧 Newsletter Signup</a>
+        <a href="#" class="link-card">☕ Buy Me a Coffee</a>
+        <a href="#" class="link-card">🛍️ Merch Store</a>
+        <a href="#" class="link-card">📅 Book a Consultation</a>
+    </div>
+
+    <footer>
+        &copy; 2026 Your Name. All rights reserved.
+    </footer>
+</div>
+
+</body>
+</html>
